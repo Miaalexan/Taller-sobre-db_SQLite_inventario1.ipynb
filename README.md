@@ -1,0 +1,1 @@
+# Taller-sobre-db_SQLite_inventario1.ipynb
